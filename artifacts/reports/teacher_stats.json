@@ -1,0 +1,36 @@
+{
+  "model_name": "gemini-2.5-flash",
+  "dry_run": false,
+  "batch_size": 25,
+  "total_labeled": 1000,
+  "newly_labeled_this_run": 844,
+  "failed_this_run": 0,
+  "retries_this_run": 4,
+  "splits": {
+    "train": 800,
+    "val": 100,
+    "test": 100
+  },
+  "class_distribution": {
+    "navigational": 162,
+    "comparison": 197,
+    "transactional": 304,
+    "informational": 176,
+    "support": 161
+  },
+  "mean_entropy": 0.6446,
+  "ambiguous_queries_top1_lt_0_70": 161,
+  "ambiguous_pct": 16.1,
+  "latency_ms": {
+    "mean": 312.77,
+    "p50": 223.48,
+    "p95": 945.27
+  },
+  "tokens_this_run": {
+    "input_tokens": 47945,
+    "output_tokens": 83159,
+    "avg_input_per_query": 56.81,
+    "avg_output_per_query": 98.53,
+    "estimated_cost_usd_this_run": 0.222281
+  }
+}

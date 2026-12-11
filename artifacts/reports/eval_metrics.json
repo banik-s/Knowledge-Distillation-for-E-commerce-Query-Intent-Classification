@@ -1,0 +1,55 @@
+{
+  "test_file": "data\\processed\\test.jsonl",
+  "num_test_queries": 100,
+  "teacher_class_distribution": {
+    "transactional": 31,
+    "informational": 17,
+    "comparison": 20,
+    "navigational": 16,
+    "support": 16
+  },
+  "soft_kl": {
+    "num_samples": 100,
+    "top1_agreement_pct": 97.0,
+    "macro_f1": 0.9702,
+    "weighted_f1": 0.9702,
+    "mean_jsd": 0.08705,
+    "mean_kl": 0.05235,
+    "ambiguous_subset": {
+      "count": 14,
+      "top1_agreement": 0.9286,
+      "top2_accuracy": 1.0,
+      "mean_jsd": 0.10805,
+      "mean_kl": 0.07461
+    },
+    "predicted_class_distribution": {
+      "transactional": 29,
+      "informational": 17,
+      "comparison": 21,
+      "navigational": 15,
+      "support": 18
+    }
+  },
+  "hard_ce": {
+    "num_samples": 100,
+    "top1_agreement_pct": 98.0,
+    "macro_f1": 0.9785,
+    "weighted_f1": 0.9801,
+    "mean_jsd": 0.18756,
+    "mean_kl": 0.28306,
+    "ambiguous_subset": {
+      "count": 14,
+      "top1_agreement": 0.9286,
+      "top2_accuracy": 1.0,
+      "mean_jsd": 0.32517,
+      "mean_kl": 0.83539
+    },
+    "predicted_class_distribution": {
+      "transactional": 30,
+      "informational": 18,
+      "comparison": 20,
+      "navigational": 15,
+      "support": 17
+    }
+  }
+}

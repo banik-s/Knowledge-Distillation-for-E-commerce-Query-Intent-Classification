@@ -1,0 +1,64 @@
+{
+  "api_url": "http://127.0.0.1:8000/predict",
+  "health": {
+    "status": "ok",
+    "model_dir": "artifacts\\models\\roberta_soft_kl",
+    "device": "cpu",
+    "quantized": false
+  },
+  "fastapi_cpu": {
+    "num_queries": 100,
+    "warmup": 10,
+    "mean_ms": 75.33,
+    "p50_ms": 73.85,
+    "p95_ms": 97.92,
+    "p99_ms": 119.71,
+    "qps": 13.28,
+    "cost_per_1k_usd": 0.0,
+    "cost_per_1m_usd": 0.0,
+    "sample": {
+      "request": {
+        "query": "brooks ghost 16 vs asics gel kayano pros and cons"
+      },
+      "response": {
+        "intent": "comparison",
+        "confidence": 0.851284,
+        "probabilities": {
+          "transactional": 0.041091,
+          "informational": 0.082027,
+          "comparison": 0.851284,
+          "navigational": 0.013604,
+          "support": 0.011994
+        },
+        "latency_ms": 69.98
+      }
+    }
+  },
+  "fastapi_cpu_int8": {
+    "num_queries": 100,
+    "warmup": 10,
+    "mean_ms": 62.13,
+    "p50_ms": 62.2,
+    "p95_ms": 71.75,
+    "p99_ms": 73.47,
+    "qps": 16.09,
+    "cost_per_1k_usd": 0.0,
+    "cost_per_1m_usd": 0.0,
+    "top1_agreement_pct": 98.0,
+    "macro_f1": 0.9774,
+    "mean_jsd": 0.08684
+  },
+  "gemini_flash": {
+    "model_name": "gemini-2.5-flash",
+    "num_queries": 12,
+    "mean_ms": 1023.14,
+    "p50_ms": 932.03,
+    "p95_ms": 1508.81,
+    "p99_ms": 1648.74,
+    "qps": 0.98,
+    "avg_input_tokens": 732.0,
+    "avg_output_tokens": 85.17,
+    "cost_per_1k_usd": 0.4325,
+    "cost_per_1m_usd": 432.52
+  }
+}
