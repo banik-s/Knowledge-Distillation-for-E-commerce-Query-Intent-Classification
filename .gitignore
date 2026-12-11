@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints & large weights
+artifacts/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+
+# Archives & large bundles
+*.zip
+*.tar
+*.tar.gz
+*.7z
+colab_bundle.zip
+trained_models.zip
+
+# Python, caches & OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store

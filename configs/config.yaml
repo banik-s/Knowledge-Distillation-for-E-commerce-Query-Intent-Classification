@@ -1,0 +1,29 @@
+seed: 42
+labels:
+  - transactional
+  - informational
+  - comparison
+  - navigational
+  - support
+
+teacher:
+  model_name: "gemini-2.5-flash"
+  temperature: 0.0
+  max_concurrency: 10
+
+student:
+  model_name: "roberta-base"
+  max_length: 64
+  temperature: 2.0
+  alpha: 1.0          # 1.0 = pure soft-label KL divergence
+  epochs: 5
+  batch_size: 32
+  learning_rate: 2e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+
+paths:
+  raw_queries: "data/raw/queries.csv"
+  processed_dir: "data/processed"
+  model_dir: "artifacts/models"
+  reports_dir: "artifacts/reports"
